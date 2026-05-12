@@ -10,7 +10,7 @@ function Watchlist() {
   return (
     <div className="min-h-screen bg-slate-950 text-white">
       <Navbar />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+      <main className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8 min-h-screen">
         <div className="space-y-4">
           <h1 className="text-4xl font-black">Your Watchlist</h1>
           <p className="text-slate-400 text-base sm:text-lg">

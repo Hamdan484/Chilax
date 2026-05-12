@@ -116,7 +116,7 @@ export const MovieDetails = () => {
       </motion.div>
 
       {/* Main Content */}
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-32 relative z-10 pb-16">
+      <main className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 -mt-32 relative z-10 pb-16">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -135,7 +135,7 @@ export const MovieDetails = () => {
               <img
                 src={posterUrl}
                 alt={movie.title}
-                className="w-full h-auto object-cover"
+                className="w-full h-auto object-cover hidden md:block"
                 onError={(e) => {
                   e.target.src =
                     "https://via.placeholder.com/300x450?text=No+Image";
@@ -202,7 +202,7 @@ export const MovieDetails = () => {
                   <motion.span
                     key={genre.id}
                     whileHover={{ scale: 1.05 }}
-                    className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-500/50 text-cyan-300 px-4 py-1 rounded-full text-sm font-semibold"
+                    className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-500/50 text-cyan-300 px-6 py-1 rounded-full text-sm font-semibold "
                   >
                     {genre.name}
                   </motion.span>

@@ -35,7 +35,7 @@ export const Footer = () => {
             className="space-y-4"
           >
             <div className="text-xl font-black bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
-              FlixHub
+              Chilax
             </div>
             <p className="text-slate-400 text-sm">
               Your ultimate destination for movies and entertainment.
@@ -98,7 +98,7 @@ export const Footer = () => {
           viewport={{ once: true }}
           className="flex flex-col md:flex-row justify-between items-center text-slate-400 text-sm"
         >
-          <div>© {currentYear} FlixHub. All rights reserved.</div>
+          <div>© {currentYear} Chilax. All rights reserved.</div>
           <div className="flex gap-6 mt-4 md:mt-0">
             <motion.a
               href="#"
