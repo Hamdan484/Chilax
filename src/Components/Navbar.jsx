@@ -39,13 +39,13 @@ export const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
             <motion.div
-              whileHover={{ scale: 1.1, rotate: 5 }}
+              whileHover={{ scale: 1.1}}
               className="relative"
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg blur opacity-75 group-hover:opacity-100 transition duration-300"></div>
-              <div className="relative bg-slate-900 px-3 py-2 rounded-lg">
-                <span className="text-xl font-black bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
-                  FlixHub
+              <div className="absolute inset-0  rounded-lg blur opacity-75 group-hover:opacity-100 transition duration-300 "></div>
+              <div className="relative py-2  rounded-sm ">
+                <span className="text-xl ml-2 font-black bg-linear-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent py-4 px-2">
+                  Chilax
                 </span>
               </div>
             </motion.div>
@@ -75,7 +75,7 @@ export const Navbar = () => {
               placeholder="Search movies..."
               value={searchValue}
               onChange={(e) => setSearchValue(e.target.value)}
-              className="bg-transparent text-slate-300 placeholder-slate-500 outline-none w-40 text-sm"
+              className="bg-transparent text-slate-300 placeholder-slate-500 outline-none w-40 text-sm text-center "
             />
             <motion.button
               whileHover={{ scale: 1.1 }}
@@ -154,13 +154,13 @@ export const Navbar = () => {
                 placeholder="Search movies..."
                 value={searchValue}
                 onChange={(e) => setSearchValue(e.target.value)}
-                className="flex-1 bg-slate-800/50 text-slate-300 placeholder-slate-500 rounded-full px-4 py-2 border border-cyan-500/30 outline-none text-sm"
+                className="flex-1 bg-slate-800/50 text-slate-300 placeholder-slate-500  px-4 py-4 border border-cyan-500/30 outline-none text-sm  rounded-full text-center "
               />
               <motion.button
                 whileTap={{ scale: 0.95 }}
                 type="submit"
-                className="bg-gradient-to-r from-cyan-500 to-blue-500 text-white rounded-full px-4 py-2"
-              >
+                className=" text-white  rounded-full px-4 py-2"
+              > 
                 <Search size={18} />
               </motion.button>
             </form>

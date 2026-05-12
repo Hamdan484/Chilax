@@ -45,7 +45,7 @@ export const Home = () => {
       <HeroSection />
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+      <main className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
         {/* Popular Movies */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -94,7 +94,7 @@ export const Home = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-slate-300 text-lg mb-8 max-w-2xl mx-auto"
+            className="text-slate-300 text-lg mb-8 max-w-2xl mx-auto text-left sm:text-center"
           >
             Explore thousands of movies, from timeless classics to the latest
             releases. Create your watchlist and never miss a great film.
@@ -102,9 +102,11 @@ export const Home = () => {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-bold py-3 px-8 rounded-lg transition-all shadow-lg hover:shadow-cyan-500/50"
+            className="bg-gradient-to-r from-cyan-500 to-blue-500  text-white font-bold py-3 px-8 rounded-lg transition-all shadow-lg border mb-2"
           >
-            Start Exploring
+            <a href="/popular" className="text-white no-underline">
+              Start Exploring
+            </a>
           </motion.button>
         </motion.div>
       </main>
