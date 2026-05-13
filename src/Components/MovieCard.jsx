@@ -20,24 +20,24 @@ export const MovieCard = ({ movie, index = 0 }) => {
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
       whileHover={{ y: -8 }}
-      className="group relative h-80 rounded-xl overflow-hidden cursor-pointer"
+      className="group relative h-80 rounded-xl overflow-hidden cursor-pointer "
     >
       {/* Background Image */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 ">
         <img
           src={backdropUrl}
           alt={movie.title}
-          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 border border-blue-500 rounded-xl overflow-hidden"
           onError={(e) => {
             e.target.src = "https://via.placeholder.com/300x450?text=No+Image";
           }}
         />
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300"></div>
+        <div className="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300"></div>
 
         {/* Glow Effect */}
-        <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/0 via-transparent to-blue-500/0 opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+        <div className="absolute inset-0 bg-linear-to-r from-cyan-500/0 via-transparent to-blue-500/0 opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
       </div>
 
       {/* Rating Badge */}
@@ -79,7 +79,7 @@ export const MovieCard = ({ movie, index = 0 }) => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-semibold py-2 rounded-lg flex items-center justify-center gap-2 transition-all"
+              className="w-full bg-linear-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-semibold py-2 rounded-lg flex items-center justify-center gap-2 transition-all"
             >
               <Play size={16} fill="currentColor" />
               Details
