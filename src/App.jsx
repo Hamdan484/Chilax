@@ -11,7 +11,7 @@ import Watchlist from "./Components/Watchlist";
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Chilax">
       <MovieProvider>
         <Routes>
           <Route path="/" element={<Home />} />
